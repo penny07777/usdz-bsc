@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08221c">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="description" content="Find the USD.z contract on BNB Smart Chain and import the BEP-20 token with its logo into a compatible wallet.">
+  <title>USD.z · Add to wallet</title>
+  <link rel="icon" href="./bscscan.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="bar">
+    <div class="wordmark"><img src="./bscscan.png" alt="" width="32" height="32">USD<span>.z</span></div>
+    <a href="https://bscscan.com/token/0x02f21307449D8C9f2824a463DD749D7F88269EDe" rel="noopener noreferrer" target="_blank">View on BscScan <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <section class="panel" aria-labelledby="title">
+      <div class="medal">
+        <div class="orbit" aria-hidden="true"></div>
+        <img src="./logo.png" width="256" height="256" alt="USD.z: a green Z crossing a gold dollar sign" fetchpriority="high">
+        <span class="badge">BNB Smart Chain <b>56</b></span>
+      </div>
+      <div class="content">
+        <p class="label">BEP-20 token</p>
+        <h1 id="title">USD<span>.z</span></h1>
+        <p class="intro">USD.z is a fixed-supply token for transfers between compatible wallets on BNB Smart Chain.</p>
+        <dl>
+          <div><dt>Token symbol</dt><dd>USD.z</dd></div>
+          <div><dt>Decimals</dt><dd>18</dd></div>
+          <div><dt>Total supply</dt><dd>27,500,000,000</dd></div>
+        </dl>
+        <div class="addr"><span class="field">Contract address</span><div class="addressLine"><code id="contract">0x02f21307449D8C9f2824a463DD749D7F88269EDe</code><button type="button" id="copy" hidden>Copy</button></div></div>
+        <div id="choose" hidden><label for="wallet">Wallet</label><select id="wallet"></select></div>
+        <button type="button" id="add" hidden><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 8V4H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V6"/><path d="M21 12h-5a2 2 0 0 0 0 4h5"/></svg><span>Add to wallet</span></button>
+        <noscript>Use the manual import instructions below.</noscript>
+        <p id="status" aria-live="polite" role="status">Import only. No payment, signature or token approval.</p>
+        <details id="manual">
+          <summary>How to import manually</summary>
+          <ol><li>Select <strong>BNB Smart Chain</strong> (chain ID 56) in your wallet.</li><li>Choose <strong>Import token</strong> or <strong>Custom token</strong>. Paste the contract address shown above.</li><li>Check that the symbol is <strong>USD.z</strong> and decimals are <strong>18</strong>. Confirm only the token import.</li></ol>
+          <p>Each wallet decides which icons to show. It may use a generic icon even after import.</p>
+        </details>
+      </div>
+    </section>
+    <footer><p>The contract does not set a USD exchange rate or provide dollar backing or redemption.</p><a href="./logo.png" download="USD.z.png">Download logo <span aria-hidden="true">↓</span></a></footer>
+  </main>
+</body>
+</html>
